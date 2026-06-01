@@ -5,6 +5,9 @@
 &lt;h3 id="1-httpshjfytop"&gt;1. https://hjfy.top/&lt;a class="headerlink" href="#1-httpshjfytop" title="Permanent link"&gt; &lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;Produit des traductions d&amp;#8217;articles arxiv en s&amp;#8217;appuyant sur une analyse fine du code LaTeX; apparemment tout contenu qui apparait dans un environnement ou une commande LaTeX n&amp;#8217;est pas traduit. La traduction (uniquement anglais - chinois) est déléguée à des services tiers, mais le rendu est&amp;nbsp;impeccable.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="Résultat de la traduction" src="/static/images/hify-mtsummit-input-output.png"&gt;&lt;/p&gt;
+&lt;h2 id="2-latextrans-httpsarxivorgpdf250818791"&gt;2. LaTeXtrans (https://arxiv.org/pdf/2508.18791)&lt;a class="headerlink" href="#2-latextrans-httpsarxivorgpdf250818791" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Les images sont issues de&amp;nbsp;https://github.com/NiuTrans/LaTeXTrans.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Article original" src="/static/images/latextrans-case1src.png"&gt; &lt;img alt="Article traduit" src="/static/images/latextrans-case1ch.png"&gt;&lt;/p&gt;
 &lt;h3 id="2-pdfmathtranslate-httpsgithubcompdfmathtranslatepdfmathtranslate"&gt;2. pdfmathtranslate (https://github.com/PDFMathTranslate/PDFMathTranslate)&lt;a class="headerlink" href="#2-pdfmathtranslate-httpsgithubcompdfmathtranslatepdfmathtranslate" title="Permanent link"&gt; &lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;Produit des traductions d&amp;#8217;articles en pdf en s&amp;#8217;appuyant sur une analyse directe du pdf. Le respect global de l&amp;#8217;apparence page par page est garanti, mais traiter le pdf est plus difficile que le LaTeX. La traduction est déléguée à des services&amp;nbsp;tiers.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="Article original" src="/static/images/pdfmathtrans-mtsummit-input.png"&gt; &lt;img alt="Article traduit" src="/static/images/pdfmathtrans-mtsummit-output.png"&gt;&lt;/p&gt;
