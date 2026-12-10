@@ -128,36 +128,72 @@
           <a href="https://anr-matos.github.io/en/pages/publications.html">[English version 🇬🇧]</a>
    </div><br>
 
-  	<p><p>Vous pouvez trouver ici les publications associées au projet, qui se trouvent aussi sur le <a href="https://anr.hal.science/search/index/?q=*&amp;anrProjectReference_s=ANR-22-CE23-0033">portail <span class="caps">HAL</span></a>.</p></p>
+   <p><p>Vous pouvez trouver ici les publications associées au projet, qui se trouvent aussi sur le <a href="https://anr.hal.science/search/index/?q=*&amp;anrProjectReference_s=ANR-22-CE23-0033">portail <span class="caps">HAL</span></a>.</p></p>
 
 
 <div class="card bg-white mb-3">
-  <div class="card-header mb-0"><h5 class="card-title mb-0"><a href="https://hal.science/hal-5762452
-">TermJudge: A Document-Level Metric Judging, Not Counting, Terminology in Machine Translation Evaluation</a></h4></div>
+  <div class="card-header mb-0"><h5 class="card-title mb-0"><a href="https://anr.hal.science/hal-05742555
+">Errare humanum est: regards croisés sur l'erreur en traduction humaine et automatique</a></h4></div>
   <div class="card-body">
-    <p class="font-italic">Nicolas Dahan, Rachel Bawden, et François Yvon. TermJudge: A Document-Level Metric Judging, Not Counting, Terminology in Machine Translation Evaluation. Proceedings of the Eleventh Conference on Machine Translation (WMT 2026), Budapest, Hongrie. ⟨hal-5762452⟩.
+    <p class="font-italic">Caroline Rossi, José Cornejo Carcamo, Natalie Kübler, Alexandra Mestivier. Errare humanum est : regards croisés sur l'erreur en traduction humaine et automatique. Journée d'études: Repenser l'erreur en traduction. Paris, 2026.
 </p>
-    <small class="text-muted">Les métriques automatiques existantes pour évaluer la traduction des termes en traduction automatique (TA) pénalisent toute divergence par rapport à une référence fixe, et ne différencient pas les erreurs de traduction avec les variations terminologiques valides que les traducteurs humains produisent couramment. Nous présentons **TermJudge**, une métrique terminologique au niveau du document qui attribue un jugement interprétable à chaque occurrence d'un terme: les occurrences conformes au glossaire sont validées de manière déterministe, tandis que les divergences sont évaluées selon une procédure en deux étapes utilisant un LLM-comme-juge, en exploitant le contexte complet du document. La première étape détecte et étiquette les erreurs terminologiques, la seconde distingue les variations valides au niveau du document des incohérences. Validé par rapport à des annotations d'erreurs expertes et à des scores MQM humains au niveau du document, **TermJudge** se classe en première position dans les méta-évaluations aux niveaux système et segment, devançant les méthodes fondées sur la conformité au glossaire et sur des estimations de qualité. Appliqué à huit systèmes traduisant des documents académiques, dans deux configurations différentes, nous observons que l'injection de glossaire permet d'éliminer les erreurs authentiques plutôt que les variations valides, et améliore la traduction des termes dans toutes les comparaisons par paires. **TermJudge** est disponible en open source.
+    <small class="text-muted">"Notre communication propose une réflexion sur le statut de l’erreur en traduction humaine et automatique, à un moment où l’automatisation des flux tend à réduire l’erreur à une grandeur quantifiable ainsi que le travail des traductaires à une simple correction des sorties de la machine. Contre cette réduction, il nous semble essentiel de réhabiliter l’erreur dans sa valeur heuristique et empirique. Nous rappelons d’abord que la traduction automatique neuronale, puis les grands modèles de langue, apprennent sur des données de traduction humaine, donc à partir d’erreurs humaines (Lommel 2020), sans pour autant produire les mêmes erreurs que les humains (Kübler et al. 2021 ; Rossi & Talbot 2023). Nous discutons les limites d’une évaluation cherchant à établir une « parité » humain-machine et plaidons, à la suite de plusieurs travaux, pour une évaluation située au niveau du document (Läubli et al. 2018 ; Krüger 2022). Nous adoptons ensuite une approche fondée sur la traductologie de corpus (Zanettin 1998 ; Aston 1999 ; Loock 2015) et sur une pratique d’annotation développée à Paris Cité depuis MeLLANGE (Kübler 2008), dans laquelle l’erreur cesse d’être un défaut pour devenir une donnée qui est observée, annotée et comparée. Or, l’annotation est un acte subjectif, et le désaccord entre annotateurs humains comme assistés par LLM (Minder et al. 2025) peut être lui-même envisagé comme une donnée. À cela s'ajoute qu'une même erreur observable ne renvoie pas au même processus selon qu’elle est produite par un humain qui comprend, interprète et choisit, ou par une machine qui calcule, prédit et génère. Surtout, la frontière entre erreur et variation acceptable est floue, en particulier pour les termes complexes (Kübler et al. 2022 ; Cabezas García & León Araúz 2023 ; Bénard 2024), et la fluidité de la traduction automatique la brouille davantage. En effet, une forme parfaitement plausible peut masquer un terme inadéquat ou une hallucination (Guerreiro et al. 2023 ; Lee et al. 2018). Nous illustrons enfin ces enjeux par une étude de cas sur le traitement de la variation terminologique. À partir d’un corpus de neuf articles en sciences de la Terre et des Planètes (STEP), nous avons annoté 3 089 occurrences réparties en 262 chaînes (un terme de base et ses variantes) dans les sorties de trois configurations fondées sur EuroLLM (Martins et al. 2024), affinées à travers un corpus parallèle de résumés d’articles du domaine dans le cadre du projet MaTOS. La variation dénominative étant un phénomène fonctionnel du discours spécialisé (Pecman 2012, 2014 ; Freixa 2022 ; Fernández-Silva 2019) et les systèmes étant entraînés et évalués segment par segment (Wicks & Post 2022), nous distinguons deux dimensions : la correction d’une forme et la cohérence de la chaîne à l’échelle du document. Ces dimensions sont annotées à la suite d’un travail de recherche sur corpus, une approche qui donne accès à la façon dont les spécialistes emploient réellement les termes (Pecman & Kübler 2022 ; Kübler et al. 2018). Nous relevons enfin une variation introduite par le système lui-même (plusieurs formes correctes là où la source n’en emploie qu’une), non motivée contrairement à la variation humaine (Kübler 2025), et susceptible de résister à la post-édition (Toral 2019). Ce faisant, nous plaidons pour une approche « vertueuse » de l’erreur : non pas la compter pour départager humains et machines, mais comprendre ce que l’erreur, et la variation, nous apprennent des processus de traduction. C’est cette compréhension qui nous semble essentielle pour former les traductaires au diagnostic et à la vérification, plus que jamais nécessaires à l’ère de l’IA."
 </small>
     
 
 <br>
  <button type="button" class="btn btn-secondary btn-sm btn-pub-copy
- mt-3 mb-3 copyable" name="@inproceedings{dahan:hal-5762452,
-title = {{TermJudge: A Document-Level Metric Judging, Not Counting, Terminology in Machine Translation Evaluation}},
-author = {Dahan, Nicolas and Bawden, Rachel, and Yvon, Fran{\c c}ois},
-url = {https://hal.science/hal-5762452},
-booktitle = {{Proceedings of the Eleventh Conference on Machine Translation (WMT 2026)}},
-address = {Budapest, Hongrie},
-organization = {{ACL}},
+ mt-3 mb-3 copyable" name="@inproceedings{rossi:hal-05742555,
+title = {{Errare humanum est : regards crois{\'e}s sur l'erreur en traduction humaine et automatique}},
+author = {Rossi, Caroline and Cornejo C{\'a}rcamo, Jos{\'e} and K{\"u}bler, Natalie and Mestivier, Alexandra},
+url = {https://hal.science/hal-05742555},
+booktitle = {{Journ{\'e}e d'{\'e}tudes Repenser l'erreur en traduction}},
+address = {Paris, France},
+publishers = {{Florence Zhang and Nicolas Froeliger and Elise Pestre}},
 year = {2026},
-month = Oct,
-keywords = {Traduction automatique, Traduction de termes, Evaluation de la traduction},
+month = Sep,
+keywords = {Error annotation ; Terminology variation ; Large language model LLM ; Translation studies ; Machine translation ; Traductologie ; Mod{\`e}le de langue LLM ; Variation terminologique ; Annotation des erreurs ; Traduction automatique},
+hal_id = {hal-05742555},
+hal_version = {v1},
 }
 " lang="en" data-original-title="" title="" aria-describedby="tooltip370027"><i class="far fa-clipboard pr-2"></i>BibTex</button>
 
     <button type="button" class="btn btn-secondary btn-sm mt-1 mb-1"
-    lang="en"><i class="far fa-file-pdf pr-2"></i><a href="https://hal.science/hal-5762452
+    lang="en"><i class="far fa-file-pdf pr-2"></i><a href="https://anr.hal.science/hal-05742555
+" style="text-decoration:none" class="text-white">HAL </a> </button>
+
+  </div>
+</div>
+
+
+<div class="card bg-white mb-3">
+  <div class="card-header mb-0"><h5 class="card-title mb-0"><a href="https://anr.hal.science/hal-05898557
+">Annotation humaine de la variation dénominative et des erreurs terminologiques dans les sorties de traduction automatique</a></h4></div>
+  <div class="card-body">
+    <p class="font-italic">José Cornejo Cárcamo, Natalie Kübler, Alexandra Mestivier. Annotation humaine de la variation dénominative et des erreurs terminologiques dans les sorties de traduction automatique. Livrable D4.2-1, Projet ANR MaTOS. ⟨hal-05560658⟩
+</p>
+    <small class="text-muted">(resumé)
+</small>
+    
+
+<br>
+ <button type="button" class="btn btn-secondary btn-sm btn-pub-copy
+ mt-3 mb-3 copyable" name="@techreport{carcamo:hal-05898557,
+title = {{Annotation humaine de la variation dénominative et des erreurs terminologiques dans les sorties de traduction automatique}},
+author = {C{'a}rcamo, Jos{\'e} Cornejo and K{\"u}bler, Natalie and Mestivier, Alexandra},
+url = {https://hal.science/hal-05898557},
+institution = {{MaTOS Project}},
+number = {deliverable D4.2-1},
+year = {2026},
+month = Nov,
+keywords = {error annotation ; LSP ; machine translation ; terminology variation ; variation terminologique ; traduction automatique ; annotation d'erreurs ; LSP},
+hal_id = {hal-05560658},
+hal_version = {v1},
+}
+" lang="en" data-original-title="" title="" aria-describedby="tooltip370027"><i class="far fa-clipboard pr-2"></i>BibTex</button>
+
+    <button type="button" class="btn btn-secondary btn-sm mt-1 mb-1"
+    lang="en"><i class="far fa-file-pdf pr-2"></i><a href="https://anr.hal.science/hal-05898557
 " style="text-decoration:none" class="text-white">HAL </a> </button>
 
   </div>
@@ -170,7 +206,7 @@ keywords = {Traduction automatique, Traduction de termes, Evaluation de la tradu
   <div class="card-body">
     <p class="font-italic">Nicolas Dahan, Ziqian Peng, François Yvon, Rachel Bawden. Improving Term Evaluation in Machine Translation: Variation Matters. AMTA 2026 - 17th Conference of the Association for Machine Translation in the Americas, Aug 2026, Quebec City, Canada. ⟨hal-05713582⟩
 </p>
-    <small class="text-muted">L'évaluation de la terminologie en traduction automatique (TA) suppose généralement qu'il n'existe qu'une seule forme cible correcte par terme source. Pourtant, les traducteurs humains introduisent couramment des variations que les métriques actuelles pénalisent comme des incohérences. Nous étudions comment prendre en compte cette variation dans l'évaluation au niveau du document de la traduction scientifique anglais-français, en combinant la **précision basée sur des glossaires**, la **cohérence de traduction** et une nouvelle mesure diagnostique de **variation inter-termes (CTV)** qui vérifie si les relations de variation sont préservées entre les langues. À partir de l'analyse de deux corpus parallèles, traduits par quatre systèmes de TA, nous constatons que : 1) les systèmes de TA génèrent **moins de variations côté cible** que les traducteurs humains ; 2) les schémas de transfert dépendent **fortement du type de variation** ; 3) les classements de cohérence **varient selon la métrique choisie** ; 4) le fait de contraindre la TA avec un glossaire **améliore la précision et la cohérence**, mais **dégrade la CTV** en supprimant des variations valides. Nous plaidons pour une **évaluation sensible à la variation**, qui prenne en compte, dans l'évaluation de la cohérence, que certaines variations cibles reflètent des variations sources.
+    <small class="text-muted">"L'évaluation de la terminologie en traduction automatique (TA) suppose généralement qu'il n'existe qu'une seule forme cible correcte par terme source. Pourtant, les traducteurs humains introduisent couramment des variations que les métriques actuelles pénalisent comme des incohérences. Nous étudions comment prendre en compte cette variation dans l'évaluation au niveau du document de la traduction scientifique anglais-français, en combinant la **précision basée sur des glossaires**, la **cohérence de traduction** et une nouvelle mesure diagnostique de **variation inter-termes (CTV)** qui vérifie si les relations de variation sont préservées entre les langues. À partir de l'analyse de deux corpus parallèles, traduits par quatre systèmes de TA, nous constatons que : 1) les systèmes de TA génèrent **moins de variations côté cible** que les traducteurs humains ; 2) les schémas de transfert dépendent **fortement du type de variation** ; 3) les classements de cohérence **varient selon la métrique choisie** ; 4) le fait de contraindre la TA avec un glossaire **améliore la précision et la cohérence**, mais **dégrade la CTV** en supprimant des variations valides. Nous plaidons pour une **évaluation sensible à la variation**, qui prenne en compte, dans l'évaluation de la cohérence, que certaines variations cibles reflètent des variations sources."
 </small>
     
 
@@ -205,7 +241,7 @@ hal_version = {v1},
   <div class="card-body">
     <p class="font-italic">Ziqian Peng, Lichao Zhu, Maxime Bouthors et François Yvon. Alignement Bilingue des Résumés et des Mots-Clés de theses.fr. Atelier sur l'Analyse et la Recherche de Textes Scientifiques (CORIA-TALN 2026), Jun 2026, Nantes, France. ⟨hal-05680111⟩.
 </p>
-    <small class="text-muted">Les développements récents des systèmes de traduction automatique (TA), en particulier l'utilisation de grands modèles de langue exploitant des longs contextes, des exemples et des informations terminologiques, ont conduit à améliorer l'utilisabilité des textes cibles générés automatiquement. Pour accompagner l'utilisation de tels systèmes pour des documents scientifiques, nous documentons dans cette contribution nos efforts pour construire des ressources pour la TA de documents académiques à partir des méta-données de theses.fr.
+    <small class="text-muted">"Les développements récents des systèmes de traduction automatique (TA), en particulier l'utilisation de grands modèles de langue exploitant des longs contextes, des exemples et des informations terminologiques, ont conduit à améliorer l'utilisabilité des textes cibles générés automatiquement. Pour accompagner l'utilisation de tels systèmes pour des documents scientifiques, nous documentons dans cette contribution nos efforts pour construire des ressources pour la TA de documents académiques à partir des méta-données de theses.fr."
 </small>
     
 
@@ -233,12 +269,86 @@ keywords = {Corpus Académiques Bilingues, Alignement de Mots-Clés, Alignement 
 
 
 <div class="card bg-white mb-3">
+  <div class="card-header mb-0"><h5 class="card-title mb-0"><a href="https://hal.science/hal-05662981
+">MaTOS: une chaine de traitements pour traduire automatiquement des résumés scientifiques sur la plateforme HAL</a></h4></div>
+  <div class="card-body">
+    <p class="font-italic">Panagiotis Tsolakis, Ziqian Peng, Laurent Romany, François Yvon et Rachel Bawden. The MaTOS Pipeline for the Translation of Scientific Abstracts on the HAL Platform. Proceedings of the 26th Annual Conference of the European Association for Machine Translation. Jun 2026, Tilburg, The Nederlands. ⟨hal-05663019⟩.
+</p>
+    <small class="text-muted">L'anglais prédomine dans la publication scientifique, ce qui désavantage les chercheurs dont l'anglais n'est pas la langue maternelle, notamment quand ils sont au début de leur carrière. La capacité à rédiger et à interagir avec des contenus scientifiques rédigés dans leur propre langue faciliterait clairement l'accès à la production scientifique. Le projet MaTOS (Machines à Traduire pour Ouvrir la Science) vise à réduire ces obstacles en développant des outils de traduction automatique pour des documents scientifiques en anglais et en français. Cet article présente la conception de la chaîne de traitement MaTOS adaptée à la plateforme HAL, qui permet de traduire automatiquement les résumés d'articles, avec validation par les auteurs, afin d'augmenter le nombre de résumés bilingues sur cette plateforme. Nous présentons également des expériences préliminaires comparant la traduction de phrases isolées, de segments de trois phrases, et des résumés complets, évaluées à l'aide de métriques d'estimation de qualité. Nous rendons disponibles tous les codes des différentes étapes de la chaîne de traitement: https://github.com/ANR-MaTOS/HAL_pipeline.
+</small>
+    
+
+<br>
+ <button type="button" class="btn btn-secondary btn-sm btn-pub-copy
+ mt-3 mb-3 copyable" name="@inproceedings{tsolakis:hal-05662981,
+title = {{The MaTOS Pipeline for the Translation of Scientific Abstracts on the HAL Platform}},
+author = {Tsolakis, Panagiotis and Peng, Ziqian and Romary, Laurent and Yvon, Fran{\c c}ois and Bawden, Rachel},
+url = {https://hal.science/hal-05662981},
+booktitle = {{EAMT 2026 - 26th Annual Conference of the European Association for Machine Translation}},
+address = {Tilburg, Netherlands},
+volume = {Proceedings of the 26th Annual Conference of the European Association for Machine Translation},
+pages = {117-126},
+year = {2026},
+month = Jun,
+keywords = {llm ; mt ; large language models ; LLM-as-a-judge ; pipeline ; evaluation ; document-level ; machine translation},
+pdf = {https://hal.science/hal-05662981v1/file/eamt_2026_pipeline_matos-3.pdf},
+hal_ID = {hal-05662981},
+hal_VERSION = {v1},
+}
+" lang="en" data-original-title="" title="" aria-describedby="tooltip370027"><i class="far fa-clipboard pr-2"></i>BibTex</button>
+
+    <button type="button" class="btn btn-secondary btn-sm mt-1 mb-1"
+    lang="en"><i class="far fa-file-pdf pr-2"></i><a href="https://hal.science/hal-05662981
+" style="text-decoration:none" class="text-white">HAL </a> </button>
+
+  </div>
+</div>
+
+
+<div class="card bg-white mb-3">
+  <div class="card-header mb-0"><h5 class="card-title mb-0"><a href="https://hal.science/hal-05663019
+">MetaDocEval: Un protocole contrastif pour évaluer les métriques de traduction automatique au niveau document</a></h4></div>
+  <div class="card-body">
+    <p class="font-italic">Nicolas Dahan, Ziqian Peng, Rachel Bawden et François Yvon. MetaDocEval: A Contrastive Framework for Evaluating Machine Translation Metrics at the Document-Level. Proceedings of the 26th Annual Conference of the European Association for Machine Translation. Jun 2026, Tilburg, The Nederlands. ⟨hal-05663019⟩.
+</p>
+    <small class="text-muted">"Les progrès récents des modèles neuronaux de traduction automatique (TA) ont suscité un intérêt accru pour l'évaluation des traductions au-delà du niveau de la phrase, permettant d'analyser des phénomènes discursifs tels que la cohérence et la cohésion. Bien que des métriques calculées au niveau des phrases puissent être appliquées à des segments plus larges, il n'est pas assuré que leurs scores reflètent réellement la qualité au niveau du document. Nous présentons Autocontra, un cadre réutilisable pour générer des jeux de tests contrastifs au niveau du document, accompagné d'un jeu de données couvrant trois paires de langues (en–fr, en–es, en–de). Ce cadre intègre la génération automatique de perturbations, un filtrage de contrôle qualité et un système d'annotation par fenêtre glissante, permettant d'ajouter de nouveaux corpus, paires linguistiques ou types de perturbations avec un minimum d'intervention manuelle. Le jeu de tests publié vise une gamme de phénomènes discursifs et de problèmes potentiels liés à la traduction au niveau du document. Pour d'évaluer le comportement des métriques en fonction de la taille du contexte, nous les appliquons selon un protocole à fenêtre glissante, en variant la taille des entrées depuis des phrase isolée jusqu'à des documents complets. Nos expériences montrent qu'aucune des métriques testées ne capture véritablement la cohérence au niveau du document. Un résultat clé est que l'utilisation de métriques basées sur les références peut avoir un effet négatif sur la détection des erreurs discursives. L'utilisation de fenêtres courtes (environ 3 phrases) offre le meilleur compromis: les mesures qui en résultent restent sensibles aux erreurs discursives, dont l'effet est progressivement dilué quand on considère des fenêtres plus étendues."
+</small>
+    
+
+<br>
+ <button type="button" class="btn btn-secondary btn-sm btn-pub-copy
+ mt-3 mb-3 copyable" name="@inproceedings{dahan:hal-05663019,
+title = {{MetaDocEval: A Contrastive Framework for Evaluating Machine Translation Metrics at the Document-Level}},
+author = {Dahan, Nicolas and Bawden, Rachel and Yvon, Fran{\c c}ois},
+url = {https://hal.science/hal-05663019},
+booktitle = {{EAMT 2026 - 26th Annual Conference of the European Association for Machine Translation}},
+address = {Tilburg, Netherlands},
+volume = {Proceedings of the 26th Annual Conference of the European Association for Machine Translation},
+pages = {287-322},
+year = {2026},
+month = Jun,
+keywords = {discourse ; document-level ; contrastive evaluation ; evaluation ; mt ; machine translation},
+pdf = {https://hal.science/hal-05663019v1/file/autocontra-13.pdf},
+hal_ID = {hal-05663019},
+hal_VERSION = {v1},
+}
+" lang="en" data-original-title="" title="" aria-describedby="tooltip370027"><i class="far fa-clipboard pr-2"></i>BibTex</button>
+
+    <button type="button" class="btn btn-secondary btn-sm mt-1 mb-1"
+    lang="en"><i class="far fa-file-pdf pr-2"></i><a href="https://hal.science/hal-05663019
+" style="text-decoration:none" class="text-white">HAL </a> </button>
+
+  </div>
+</div>
+
+
+<div class="card bg-white mb-3">
   <div class="card-header mb-0"><h5 class="card-title mb-0"><a href="https://hal.science/hal-05608444
 ">Corpus parallèles de documents scientifiques pour la traduction automatique entre français et anglais</a></h4></div>
   <div class="card-body">
     <p class="font-italic">Ziqian Peng, Lichao Zhu, Rachel Bawden, Maud Bénard, Éric de la Clergerie, et al.. Parallel Corpora of Scholarly Documents for English-French Machine Translation. BUCC 2026 - 19th Workshop on Building and Using Comparable Corpora, LREC2026, May 2026, Palma de Mallorca, Spain. ⟨hal-05608444⟩.
 </p>
-    <small class="text-muted">La capacité croissante des grands modèles de langue (LLM) à traiter de longs contextes ouvre de nouvelles perspectives pour la traduction automatique (TA) au niveau du document, en particulier dans le domaine de la communication scientifique. En effet, la traduction de textes scientifiques nécessite d’intégrer à la fois des informations contextuelles locales et à long terme afin de garantir la cohérence et l’homogénéité de l’ensemble du document. Cependant, les corpus parallèles au niveau du document pour ce type de textes restent rares, ce qui limite à la fois l’évaluation et l’adaptation à ce domaine des systèmes de TA destinés à cette tâche. Pour combler cette lacune, nous présentons PARAEPS (un corpus bilingue en sciences de la Terre et des planètes) et PARANLP (un corpus bilingue en traitement des langues), deux nouveaux corpus parallèles couvrant 14 000 résumés et 105 articles complets dans deux domaines scientifiques, destinés à être utilisés à des fins d'affinage et d'évaluation. Nous comparons les performances de huit systèmes de TA sur ces ensembles de test et constatons que l'affinage sur des documents complets permet de combler l'écart entre des systèmes ouverts basés sur des grands modèles de langue et des systèmes commerciaux. Nous constatons également que les performances des LLM récents peuvent se détériorer lorsqu'ils traduisent des articles complets plutôt que de les traduire paragraphe par paragraphe. Ces expériences soulignent la nécessité de disposer de corpus tels que PARAEPS et PARANLP. 
+    <small class="text-muted">"La capacité croissante des grands modèles de langue (LLM) à traiter de longs contextes ouvre de nouvelles perspectives pour la traduction automatique (TA) au niveau du document, en particulier dans le domaine de la communication scientifique. En effet, la traduction de textes scientifiques nécessite d’intégrer à la fois des informations contextuelles locales et à long terme afin de garantir la cohérence et l’homogénéité de l’ensemble du document. Cependant, les corpus parallèles au niveau du document pour ce type de textes restent rares, ce qui limite à la fois l’évaluation et l’adaptation à ce domaine des systèmes de TA destinés à cette tâche. Pour combler cette lacune, nous présentons PARAEPS (un corpus bilingue en sciences de la Terre et des planètes) et PARANLP (un corpus bilingue en traitement des langues), deux nouveaux corpus parallèles couvrant 14 000 résumés et 105 articles complets dans deux domaines scientifiques, destinés à être utilisés à des fins d'affinage et d'évaluation. Nous comparons les performances de huit systèmes de TA sur ces ensembles de test et constatons que l'affinage sur des documents complets permet de combler l'écart entre des systèmes ouverts basés sur des grands modèles de langue et des systèmes commerciaux. Nous constatons également que les performances des LLM récents peuvent se détériorer lorsqu'ils traduisent des articles complets plutôt que de les traduire paragraphe par paragraphe. Ces expériences soulignent la nécessité de disposer de corpus tels que PARAEPS et PARANLP."
 </small>
     
 
@@ -271,7 +381,7 @@ keywords = {Large language models ; Long-context Modelling ; Scientific Document
   <div class="card-body">
     <p class="font-italic">José Cornejo Cárcamo, Natalie Kübler, Alexandra Mestivier. Analyse qualitative des termes traduits automatiquement et de leurs variantes intratextuelles : comment le système de traduction automatique gère-t-il ces variations ?. Rencontres Doctorales Monique Mémet – 47e colloque du GERAS, Groupe d'Etude et de Recherche en Anglais de Spécialité (GERAS), Mar 2026, Dijon, France. ⟨hal-05560658⟩
 </p>
-    <small class="text-muted">La variation terminologique intratextuelle, qui se caractérise par l'utilisation de différentes formes linguistiques pour désigner un même concept au sein d'un texte (Fernández-Silva 2019 ; Freixa 2022), pose des défis importants aux systèmes de traduction automatique (TA) dans le discours scientifique spécialisé (Haque et al. 2019, 2020 ; Bénard 2023, 2024). Malgré les capacités croissantes de la TA, les connaissances sur la manière dont les systèmes traitent les variantes terminologiques intratextuelles dans des domaines hautement spécialisés restent limitées. Cette recherche examine comment un système de TA gère les termes de base et leurs variantes dans des articles en sciences de la Terre et des Planètes. Nous avons annoté manuellement dix articles de recherche en anglais afin d’identifier les termes de base et leurs variantes intratextuelles, puis nous avons traduit ces textes en français à l’aide d’un système interne, développé pour le projet ANR MaTOS (Peng et al. 2025) . Nous avons mené une analyse qualitative des erreurs sur des segments contenant les unités terminologiques précédemment identifiées, en utilisant une typologie basée sur Bénard (2024), Bénard, Kübler, Mestivier, Minder & Zhu (2024), Cabezas García & León Araúz (2023), Kübler, Mestivier & Pecman (2022) et Kübler (2008), en nous concentrant sur quatre catégories : les erreurs lexicales et terminologiques, syntaxiques et structurelles, d’adaptation à la langue cible et de transfert. Nous présentons les erreurs annotées dans les sorties de TA, en illustrant par des exemples concrets les types d’erreurs que le système produit encore lors de la traduction d’unités terminologiques, notamment les erreurs de choix lexical, les créations littérales, les hallucinations, les calques et les incohérences terminologiques. Nous accordons une attention particulière aux erreurs survenant lorsque des termes ou des variantes sont intégrés dans des groupes nominaux complexes (León Araúz & Cabezas García 2020 ; Bénard 2023), où le système est confronté à un double défi : résoudre la complexité terminologique tout en gérant la complexité syntaxique — une difficulté amplifiée par les différences structurelles entre l'anglais et le français. Enfin, nous discutons de la manière dont la consultation de corpus a permis de distinguer les véritables erreurs des variations terminologiques acceptables. Cette recherche contribue à la compréhension des limites de la TA en matière de variation terminologique et au développement de segments annotés pour évaluer la qualité de la traduction terminologique dans des domaines spécialisés.
+    <small class="text-muted">"La variation terminologique intratextuelle, qui se caractérise par l'utilisation de différentes formes linguistiques pour désigner un même concept au sein d'un texte (Fernández-Silva 2019 ; Freixa 2022), pose des défis importants aux systèmes de traduction automatique (TA) dans le discours scientifique spécialisé (Haque et al. 2019, 2020 ; Bénard 2023, 2024). Malgré les capacités croissantes de la TA, les connaissances sur la manière dont les systèmes traitent les variantes terminologiques intratextuelles dans des domaines hautement spécialisés restent limitées. Cette recherche examine comment un système de TA gère les termes de base et leurs variantes dans des articles en sciences de la Terre et des Planètes. Nous avons annoté manuellement dix articles de recherche en anglais afin d’identifier les termes de base et leurs variantes intratextuelles, puis nous avons traduit ces textes en français à l’aide d’un système interne, développé pour le projet ANR MaTOS (Peng et al. 2025) . Nous avons mené une analyse qualitative des erreurs sur des segments contenant les unités terminologiques précédemment identifiées, en utilisant une typologie basée sur Bénard (2024), Bénard, Kübler, Mestivier, Minder & Zhu (2024), Cabezas García & León Araúz (2023), Kübler, Mestivier & Pecman (2022) et Kübler (2008), en nous concentrant sur quatre catégories : les erreurs lexicales et terminologiques, syntaxiques et structurelles, d’adaptation à la langue cible et de transfert. Nous présentons les erreurs annotées dans les sorties de TA, en illustrant par des exemples concrets les types d’erreurs que le système produit encore lors de la traduction d’unités terminologiques, notamment les erreurs de choix lexical, les créations littérales, les hallucinations, les calques et les incohérences terminologiques. Nous accordons une attention particulière aux erreurs survenant lorsque des termes ou des variantes sont intégrés dans des groupes nominaux complexes (León Araúz & Cabezas García 2020 ; Bénard 2023), où le système est confronté à un double défi : résoudre la complexité terminologique tout en gérant la complexité syntaxique — une difficulté amplifiée par les différences structurelles entre l'anglais et le français. Enfin, nous discutons de la manière dont la consultation de corpus a permis de distinguer les véritables erreurs des variations terminologiques acceptables. Cette recherche contribue à la compréhension des limites de la TA en matière de variation terminologique et au développement de segments annotés pour évaluer la qualité de la traduction terminologique dans des domaines spécialisés."
 </small>
     
 
